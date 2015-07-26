@@ -1,0 +1,23 @@
+Regras aplicadas (ver [main.php](https://github.com/ppKrauss/SBPqO-2015/blob/master/src/php/main.php)):
+* simbolo de ±: "10±2" ao invés de "10 ± 2" (sem espaços).
+* simbolo de ±: "em ±2,5mm" ao invés de "em ± 2,5mm".
+* simbolo especial de menos em intervalos: "1º−3º quartil e 8,0−15,0" ao invés de "1º-3º quartil e 8,0-15,0". (cuidado em códigos como "A13-2" fora do "Apoio")
+* percentual solto gruda a direita: "entre 32,7% e" não "entre 32,7 % e"
+* microespaço em comparativos de "P" ou de numeros, "p<4" fiva "p < 4" (mas é microspace "p&#8239;<&#8239;4")
+* espaço para fora de sup ou sub: trim para fora quando for o caso.
+
+Sugestões de regras complementares no XML ou planilha:
+* submeter as instituições das afiliações à normalização no [WAITA](http://wayta.scielo.org/)... Pode-se substituir o campo por um código e normalizar os campos numa planilha.
+
+Sugestões para revisão humana:
+* usar corretor ortográfico para inspeção (mínimo de correção).
+* nomes sem abreviação, "Mello, Barros RN" seria "Mello SM, Barros RN".
+* "9,7±1,3anos" seria "9,7±1,3 anos", com espaço.
+* intervalos de percentual: "10-15%" seria "10%−15%" (ao passo que "5−10μm" estaria correto).
+* uso do símbolo de litros, "5μl" seria "μL". Ex: "células/mL".
+* "divididas em 5 grupos: 1) grupo controle, 2) grupo FPré, 3) ..." seria "... 1) grupo controle; 2) grupo FPré; 3) ...", com ";".
+* "controle (n=21, 18,8 anos)" seria "(n=21; 18,8 anos)" com ";".
+* coisas estranhas, melhor nem tocar no espaço? como "OR: 1.16; 95%CI: 0.60", seria "OR: 1.16; 95% CI: 0.60"?
+* usar produto (middle dot) nas unidades: "nmol F/g" seria "nmol∙F/g" (mais usado que "nmol×F/g") .. requer inventário da revista. Cuidado não é "⋅" (cdot).
+* "Nº" não é mesma coisa que "N°", que só deve ser usado em "°C"
+* usar logaritmo com sub (ex. log10).
