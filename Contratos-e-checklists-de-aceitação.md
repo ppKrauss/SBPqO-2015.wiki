@@ -1,2 +1,2 @@
 
-* [[Contrato de Solange para Peter, entregas EP1.1 e EP2.1]]
+* [[Contrato entre Solange e Peter, entregas EP1 e EP2]]
