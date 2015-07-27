@@ -1,0 +1,20 @@
+
+Considerando que na [cadeia de suprimentos do Projeto Resumos do SBPqO-2015](https://github.com/ppKrauss/SBPqO-2015/blob/master/README.md) o controle fiscal e de qualidade deve realizado a cada recebimento/entrega, de um prestador para o outro (participantes da cadeia), o presente documento, descritivo das **entregas *EP1.1*, *EP1.4*, *EP2.1* e *EP2.4* de Solange para Peter**, é parte integrante das Condições Gerais firmadas entre as partes do Projeto.
+
+A seguir HTM1 e CSV1 a CSV3 são os rótulos de materiais entregues, conforme fixado no *workflow* geral do projeto.
+
+## Prazos
+As entregas EP1.1 e EP1.4, conforme fixado em [entendimentos prévios](https://trello.com/c/QDTyyyQg/14-entregas-ep1-1-e-ep1-4-para-todos-comecarem-a-produzir), tem como data máxima 3/8/2015. As entregas *EP2.1* e *EP2.4*,  17/8/2015.
+
+## Checklist de aceitação de HTM1
+* Arquivo formatado em HTML5 e UTF8 conforme recomendações [ePING, Tabela 12 – Meios de Publicação](http://eping.governoeletronico.gov.br/#p2s3.1).
+* Estruturação dos campos conforme `amostras/AO_t2.html`, com 6 campos separados por tags `<br>`.
+* Um resumo da entrega, com o número total de resumos, e a lista dos identificadores dos resumos. 
+
+## Checklist de aceitação dos arquivos CSV
+
+* Arquivo *MIME text/csv* ([RFC 4180](https://tools.ietf.org/html/rfc4180)), charset UTF-8.
+
+  * CSV1 segue o modelo [indiceDescritores](https://github.com/ppKrauss/SBPqO-2015/blob/master/amostras/indiceDescritores-t1.csv).
+  * CSV2 segue o modelo [localHorario](https://github.com/ppKrauss/SBPqO-2015/blob/master/amostras/localHorario-t1.csv).
+  * CSV3 segue o modelo [indiceAutores](https://github.com/ppKrauss/SBPqO-2015/blob/master/amostras/indiceAutores-t1.csv).
