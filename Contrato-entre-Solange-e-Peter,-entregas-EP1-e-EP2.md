@@ -1,7 +1,7 @@
 
-Considerando que na [cadeia de suprimentos do Projeto Resumos do SBPqO-2015](https://github.com/ppKrauss/SBPqO-2015/blob/master/README.md) o controle fiscal e de qualidade deve realizado a cada recebimento/entrega, de um prestador para o outro (participantes da cadeia), o presente documento, descritivo das **entregas *EP1.1*, *EP1.4*, *EP2.1* e *EP2.4* de Solange para Peter**, é parte integrante das Condições Gerais firmadas entre as partes do Projeto.
+Considerando que na [cadeia de suprimentos do Projeto Resumos do SBPqO-2015](https://github.com/ppKrauss/SBPqO-2015/blob/master/README.md) o controle fiscal e de qualidade deve realizado a cada recebimento/entrega, de um prestador para o outro (participantes da cadeia), o presente documento, descritivo das **entregas *EP1.1*, *EP1.4*, *EP2.1* e *EP2.4* de Solange para Peter**, é parte integrante das Condições Gerais do contrato firmado entre as partes do Projeto.
 
-A seguir HTM1 e CSV1 a CSV3 são os rótulos de materiais entregues, conforme fixado no *workflow* geral do projeto.
+A seguir HTM1 e CSV1 a CSV3 são os rótulos de materiais entregues, conforme fixado no *workflow* geral do projeto. O checklist refere-se ao conjunto de condições que serão averiguadas a cada entrega: não sendo cumpridas uma ou mais condições, a entrega não será aceita. O cumprimento de prazo refere-se sempre a entrega aceita.
 
 ## Prazos
 As entregas EP1.1 e EP1.4, conforme fixado em [entendimentos prévios](https://trello.com/c/QDTyyyQg/14-entregas-ep1-1-e-ep1-4-para-todos-comecarem-a-produzir), tem como data máxima 3/8/2015. As entregas *EP2.1* e *EP2.4*,  17/8/2015.
@@ -18,3 +18,5 @@ As entregas EP1.1 e EP1.4, conforme fixado em [entendimentos prévios](https://t
   * CSV1 segue o modelo [indiceDescritores](https://github.com/ppKrauss/SBPqO-2015/blob/master/amostras/indiceDescritores-t1.csv).
   * CSV2 segue o modelo [localHorario](https://github.com/ppKrauss/SBPqO-2015/blob/master/amostras/localHorario-t1.csv).
   * CSV3 segue o modelo [indiceAutores](https://github.com/ppKrauss/SBPqO-2015/blob/master/amostras/indiceAutores-t1.csv).
+
+* os dados CSV precisam estar consistentes entre si e com os IDs dos resumos.
