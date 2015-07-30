@@ -10,6 +10,7 @@ As entregas EP1.1 e EP1.4, conforme fixado em [entendimentos prévios](https://t
 * Arquivo formatado em HTML5 e UTF8 conforme recomendações [ePING, Tabela 12 – Meios de Publicação](http://eping.governoeletronico.gov.br/#p2s3.1).
 * Estruturação dos campos conforme `amostras/AO_t2.html`, com 6 campos separados por tags `<br>`.
 * Um resumo da entrega, com o número total de resumos, e a lista dos identificadores dos resumos. 
+* Nas entregas EP2.1 e EP2.4, uma lista dos IDs dos resumos de fato alterados (serão ignorados os demais), que não podem exceder a 100 inclusões/alterações (número de deleções é livre).
 
 ## Checklist de aceitação dos arquivos CSV
 
