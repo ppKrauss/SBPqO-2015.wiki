@@ -23,9 +23,12 @@ Apesar das convenções de 2014 terem sido mantidas, houveram pequenas mudanças
 
 <article id="PE001" secid="PE">
 ...
+
 <period><start day="2014−09−04">9:00</start>...
+
 ... <location idref="loc2">Sala Camerino – 1 andar</location>
-... <keys><key idref="k2">Aulas</key>
+
+... <keys><key idref="k2">Aulas</key> ...
 
 ```
 Resumindo em XPath, esses são os novos atributos:
