@@ -1,3 +1,4 @@
+&nbsp;[STATUS DESTE CONTRATO: **EM CONSULTA** PARA FECHAMENTO]
 
 Considerando que na [cadeia de suprimentos do Projeto Resumos do SBPqO-2015](https://github.com/ppKrauss/SBPqO-2015/blob/master/README.md) o controle fiscal e de qualidade deve realizado a cada recebimento/entrega, de um prestador para o outro (participantes da cadeia), o presente documento, descritivo das **entregas *EP1.1*, *EP1.4*, *EP2.1* e *EP2.4* de Solange para Peter**, é parte integrante das Condições Gerais do contrato firmado entre as partes do Projeto.
 
