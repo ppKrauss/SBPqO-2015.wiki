@@ -5,7 +5,7 @@ Considerando que na [cadeia de suprimentos do Projeto Resumos do SBPqO-2015](htt
 A seguir HTM1 e CSV1 a CSV3 são os rótulos de materiais entregues, conforme fixado no *workflow* geral do projeto. O checklist refere-se ao conjunto de condições que serão averiguadas a cada entrega: não sendo cumpridas uma ou mais condições, a entrega não será aceita. O cumprimento de prazo refere-se sempre a entrega aceita.
 
 ## Prazos
-As entregas EP1.1 e EP1.4, conforme fixado em [entendimentos prévios](https://trello.com/c/QDTyyyQg/14-entregas-ep1-1-e-ep1-4-para-todos-comecarem-a-produzir), tem como data máxima 3/8/2015. As entregas *EP2.1* e *EP2.4*,  17/8/2015.
+As entregas EP1.1 e EP1.4, conforme fixado em [entendimentos prévios](https://trello.com/c/QDTyyyQg/14-entregas-ep1-1-e-ep1-4-para-todos-comecarem-a-produzir), tem como data máxima (12hs de) 3/8/2015. As entregas *EP2.1* e *EP2.4*,  (12hs de) 17/8/2015.
 
 ## Checklist de aceitação de HTM1
 * Arquivo formatado em HTML5 e UTF8 conforme recomendações [ePING, Tabela 12 – Meios de Publicação](http://eping.governoeletronico.gov.br/#p2s3.1).
