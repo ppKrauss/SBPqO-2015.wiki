@@ -17,7 +17,8 @@ Apesar das convenções de 2014 terem sido mantidas, houveram pequenas mudanças
 <sec id="PE" label="PE" sec-order="0" subsec="" sec-type="modalidade">
 
 <days n="1"><day iso="2014−09−04">04/09/2014</day></days>
-<locations><location idref="loc2">Sala Camerino – 1 andar</location></locations>
+<locations><location idref="loc2">Sala Camerino – 1 andar</location>
+</locations>
 
 <keys><key pubid-list="PE004" id="k10">Acolhimento</key> ...
 
