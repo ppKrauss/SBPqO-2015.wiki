@@ -1,0 +1,1 @@
+<hr/><p align="center">Wiki da SBPqO-2015</p>
