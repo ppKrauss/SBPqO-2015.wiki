@@ -14,7 +14,7 @@ As entregas EP1.1 e EP1.4, conforme fixado em [entendimentos prévios](https://t
 * Nas entregas *EP2.1* e *EP2.4*, uma lista dos IDs dos resumos de fato alterados (serão ignorados os demais), que não podem exceder a 50 resumos alterados ou inclusos (número de deleções é livre).
 * Na entrega final das planilhas, *EP2.4*, a planilha [`indiceAutores`](https://github.com/ppKrauss/SBPqO-2015/blob/master/amostras/indiceAutores-t1.csv) não será conferida: será fornecida (por Peter) uma listagem dos nomes de autores com respectivos resumos, a caberá ao responsável confirmar (assinar) que todos os nomes foram de fato contemplados por respectivos resumos.
 
-## Checklist de aceitação dos arquivos CSV
+## Checklist de aceitação dos arquivos CSV 
 
 * Arquivo *MIME text/csv* ([RFC 4180](https://tools.ietf.org/html/rfc4180)), charset UTF-8.
 
@@ -23,3 +23,6 @@ As entregas EP1.1 e EP1.4, conforme fixado em [entendimentos prévios](https://t
   * CSV3 segue o modelo [indiceAutores](https://github.com/ppKrauss/SBPqO-2015/blob/master/amostras/indiceAutores-t1.csv).
 
 * os dados CSV precisam estar consistentes entre si e com os IDs dos resumos.
+
+## Responsabilidade Claudio+Solange nos CSVs de conteúdo-extra
+...
