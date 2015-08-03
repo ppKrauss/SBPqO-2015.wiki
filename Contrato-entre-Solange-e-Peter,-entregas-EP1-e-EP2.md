@@ -1,4 +1,4 @@
-&nbsp;[STATUS DESTE CONTRATO: **EM CONSULTA** PARA FECHAMENTO]
+&nbsp;[STATUS DESTE CONTRATO: **ACEITO**]
 
 Considerando que na [cadeia de suprimentos do Projeto Resumos do SBPqO-2015](https://github.com/ppKrauss/SBPqO-2015/blob/master/README.md) o controle fiscal e de qualidade deve realizado a cada recebimento/entrega, de um prestador para o outro (participantes da cadeia), o presente documento, descritivo das **entregas *EP1.1*, *EP1.4*, *EP2.1* e *EP2.4* de Solange para Peter**, é parte integrante das Condições Gerais do contrato firmado entre as partes do Projeto.
 
@@ -11,7 +11,8 @@ As entregas EP1.1 e EP1.4, conforme fixado em [entendimentos prévios](https://t
 * Arquivo formatado em HTML5 e UTF8 conforme recomendações [ePING, Tabela 12 – Meios de Publicação](http://eping.governoeletronico.gov.br/#p2s3.1).
 * Estruturação dos campos conforme `amostras/AO_t2.html`, com 6 campos separados por tags `<br>`.
 * Um resumo da entrega, com o número total de resumos, e a lista dos identificadores dos resumos. 
-* Nas entregas EP2.1 e EP2.4, uma lista dos IDs dos resumos de fato alterados (serão ignorados os demais), que não podem exceder a 50 resumos alterados ou inclusos (número de deleções é livre).
+* Nas entregas *EP2.1* e *EP2.4*, uma lista dos IDs dos resumos de fato alterados (serão ignorados os demais), que não podem exceder a 50 resumos alterados ou inclusos (número de deleções é livre).
+* Na entrega final das planilhas, *EP2.4*, a planilha [`indiceAutores`](https://github.com/ppKrauss/SBPqO-2015/blob/master/amostras/indiceAutores-t1.csv) não será conferida: será fornecida (por Peter) uma listagem dos nomes de autores com respectivos resumos, a caberá ao responsável confirmar (assinar) que todos os nomes foram de fato contemplados por respectivos resumos.
 
 ## Checklist de aceitação dos arquivos CSV
 
