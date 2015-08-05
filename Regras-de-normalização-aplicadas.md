@@ -3,7 +3,7 @@ Regras aplicadas (ver [main.php](https://github.com/ppKrauss/SBPqO-2015/blob/mas
 * simbolo de ±: "em ±2,5mm" ao invés de "em ± 2,5mm".
 * simbolo especial de menos em intervalos: "1º−3º quartil e 8,0−15,0" ao invés de "1º-3º quartil e 8,0-15,0". (cuidado em códigos como "A13-2" fora do "Apoio")
 * percentual solto gruda a direita: "entre 32,7% e" não "entre 32,7 % e"
-* microespaço em comparativos de "P" ou de numeros, "p<4" fiva "p < 4" (mas é microspace "p&#8239;<&#8239;4")
+* meio-espaço em comparativos de "P" ou de numeros, "p<4" ou "p&nbsp;<&nbsp;4" fica "p&#8239;<&#8239;4" (com meio-espaço)
 * espaço para fora de sup ou sub: trim para fora quando for o caso.
 
 Sugestões de regras complementares no XML ou planilha:
