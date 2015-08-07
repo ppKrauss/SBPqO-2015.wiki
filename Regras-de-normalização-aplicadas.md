@@ -1,10 +1,13 @@
-Regras aplicadas (ver [main.php](https://github.com/ppKrauss/SBPqO-2015/blob/master/src/php/main.php)):
+Regras aplicadas sobre o conteúdo dos resumos (ver [main.php](https://github.com/ppKrauss/SBPqO-2015/blob/master/src/php/main.php)):
 * simbolo de ±: "10±2" ao invés de "10 ± 2" (sem espaços).
 * simbolo de ±: "em ±2,5mm" ao invés de "em ± 2,5mm".
-* simbolo especial de menos em intervalos: "1º−3º quartil e 8,0−15,0" ao invés de "1º-3º quartil e 8,0-15,0". (cuidado em códigos como "A13-2" fora do "Apoio")
-* percentual solto gruda a direita: "entre 32,7% e" não "entre 32,7 % e"
-* meio-espaço em comparativos de "P" ou de numeros, "p<4" ou "p&nbsp;<&nbsp;4" fica "p&#8239;<&#8239;4" (com meio-espaço)
-* espaço para fora de sup ou sub: trim para fora quando for o caso.
+* [*non-breaking-hyphen*](https://en.wikipedia.org/wiki/Hyphen#Nonbreaking_hyphens) em intervalos: "1º&amp;#8209;3º quartil e 8,0&amp;#8209;15,0" ao invés de "1º-3º quartil e 8,0-15,0".
+* percentual solto gruda a direita: "... 32,7% ..." não "... 32,7 % ..."
+* meio-espaço (`&#8239;`) em comparativos de "P" (ou "N") ou de numeros, "p<4" ou "p < 4" fica "p&#8239;<&#8239;4" (espaço menor e sem quebra).
+* espaço para fora de sup ou sub: trim para fora quando for o caso. "X<sup>2</sup>&nbsp;X" ao invés de "X<sup>2&nbsp;</sup>X".
+
+
+<!--
 
 Sugestões de regras complementares no XML ou planilha:
 * submeter as instituições das afiliações à normalização no [WAITA](http://wayta.scielo.org/)... Pode-se substituir o campo por um código e normalizar os campos numa planilha.
@@ -21,3 +24,4 @@ Sugestões para revisão humana:
 * usar produto (middle dot) nas unidades: "nmol F/g" seria "nmol∙F/g" (mais usado que "nmol×F/g") .. requer inventário da revista. Cuidado não é "⋅" (cdot).
 * "Nº" não é mesma coisa que "N°", que só deve ser usado em "°C"
 * usar logaritmo com sub (ex. log10).
+-->
