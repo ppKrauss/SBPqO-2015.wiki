@@ -9,12 +9,12 @@ As planilhas (arquivos CSV) e conteúdos formatados (arquivos HTML) dos [conteú
 Conteúdo  | Rótulos | Formato
 --- | --- | ---
 Comissões | comissoes | html
-Contatos | contatos | csv
+Contatos | contatos | html/txt
 Cursos e Simpósios | cursosSimposiosEventos; cursosSimposiosGrupoDia | csv
 Expediente da Revista | expediente | html
 Informações Gerais | infosGerais | html
 Instruções para Autores | infosAutores | html
-Localização | localizacao | csv
-Patrocinadores | patrocinadoresGrupo; patrocinadoresLogos | csv
+Localização | localizacao | html/txt
+Patrocinadores | patrocinadoresGrupo; patrocinadoresLogos | html/imgs
 Programação | programacaoEventos; programacaoGrupoDia | csv
 Reuniões Paralelas | reunioesParalelasEventos; reunioesParalelasGrupoDia | csv
