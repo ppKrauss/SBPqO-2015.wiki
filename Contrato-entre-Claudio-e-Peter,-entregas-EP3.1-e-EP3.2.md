@@ -27,4 +27,4 @@ Editorial | Editorial | [editorial.html](https://github.com/ppKrauss/SBPqO-2015/
 Expediente da Revista | Expediente da Revista | [expediente.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/ExpedienteRevista/expediente.html)
 Instruções para Autores | Instruções aos Apresentadores | [instrucoes_autores_teste.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/InstrucoesAutores/instrucoes_autores_teste.html)
 Comissões (avaliadores 2015) | Comissões?  | [commissoes.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/Comissoes/commissoes.html)
-Patrocinadores | ? | ...
+Patrocinadores | ? | [ParceirosLogos](https://github.com/ppKrauss/SBPqO-2015/tree/master/entregas/conteudoExtra/ParceirosLogos)
