@@ -25,8 +25,7 @@ Resumos | Resumos | resumos.pdf
 Informações Gerais | ?? | conselhos, etc.
 Editorial | Editorial | ?
 Expediente da Revista | Expediente da Revista | ?ingles
-Instruções para Autores | Instruções para Autores? | ...
+Instruções para Autores | Instruções aos Apresentadores | [instrucoes_autores_teste.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/InstrucoesAutores/instrucoes_autores_teste.html)
 Comissões (avaliadores 2015) | Comissões?  | ...
 Patrocinadores | ? | ...
-
 
