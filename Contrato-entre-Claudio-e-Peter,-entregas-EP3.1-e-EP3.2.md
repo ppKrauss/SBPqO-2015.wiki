@@ -20,12 +20,11 @@ Reuniões Paralelas | reunioesParalelasEventos; reunioesParalelasGrupoDia | csv
 [APP](http://comptek.com.br/homolog/32sbpqo/ipad.html)  | PDF | Ref.
 --- | --- | ---
 Programação | Programação? | [programacao-paula.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/Programacao/programacao-paula.html)
-Cursos e Simpósios | Cursos e Simpósios |  programacao-paula.html
+Cursos e Simpósios | Cursos e Simpósios |   [cursos.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/CursosSimposios/cursos.html) (talvez parte em `programacao-paula`)
 Resumos | Resumos | resumos.pdf
-Informações Gerais | ?? | conselhos, etc.
-Editorial | Editorial | ?
-Expediente da Revista | Expediente da Revista | ?ingles
+Informações Gerais | ?? | [informacoes.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/InformacoesGerais/informacoes.html)
+Editorial | Editorial | [editorial.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/Editorial/editorial.html)
+Expediente da Revista | Expediente da Revista | [expediente.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/ExpedienteRevista/expediente.html)
 Instruções para Autores | Instruções aos Apresentadores | [instrucoes_autores_teste.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/InstrucoesAutores/instrucoes_autores_teste.html)
-Comissões (avaliadores 2015) | Comissões?  | ...
+Comissões (avaliadores 2015) | Comissões?  | [commissoes.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/Comissoes/commissoes.html)
 Patrocinadores | ? | ...
-
