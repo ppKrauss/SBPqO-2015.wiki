@@ -19,8 +19,8 @@ Reuniões Paralelas | reunioesParalelasEventos; reunioesParalelasGrupoDia | csv
 ## Correspondência entre PDF e APP
 [APP](http://comptek.com.br/homolog/32sbpqo/ipad.html)  | PDF | Ref.
 --- | --- | ---
-Programação | Programação? | ?
-Cursos e Simpósios | Cursos e Simpósios |  cursosSimposiosEventos; cursosSimposiosGrupoDia
+Programação | Programação? | [programacao-paula.html](https://github.com/ppKrauss/SBPqO-2015/blob/master/entregas/conteudoExtra/Programacao/programacao-paula.html)
+Cursos e Simpósios | Cursos e Simpósios |  programacao-paula.html
 Resumos | Resumos | resumos.pdf
 Informações Gerais | ?? | conselhos, etc.
 Editorial | Editorial | ?
@@ -28,6 +28,5 @@ Expediente da Revista | Expediente da Revista | ?ingles
 Instruções para Autores | Instruções para Autores? | ...
 Comissões (avaliadores 2015) | Comissões?  | ...
 Patrocinadores | ? | ...
-
 
 
